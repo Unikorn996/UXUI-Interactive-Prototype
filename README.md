@@ -29,5 +29,5 @@ Then open `http://localhost:5173/`.
 ## Notes
 
 - **State persistence**: progress is saved in `localStorage`; Resume returns to the active question.
-- **Auto-pause (optional)**: when enabled, the app pauses on tab blur/visibility change and routes to `anchor.html`.
+- **Auto-pause**: when enabled, the app pauses on tab blur/visibility change and routes to `anchor.html`.
 
