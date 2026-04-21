@@ -1,6 +1,6 @@
 # Language Learning App — Interactive Prototype
 
-Mobile-sized interactive prototype (iPhone 14 Pro reference) based on the provided wireframes.
+Mobile-sized interactive prototype (iPhone 14 Pro reference) based on the wireframes from Assignment 2.
 
 ## Pages
 
@@ -9,11 +9,9 @@ Mobile-sized interactive prototype (iPhone 14 Pro reference) based on the provid
 - `anchor.html` — Cognitive Anchor / Paused (“Welcome back” + “Lesson Paused” + Resume)
 - `mastered.html` — Mastered summary
 
-`index.html` is the landing entry (so you can serve the folder root without redirects).
+`index.html` is the landing entry (so the folder root can be served without redirects).
 
 ## Run locally
-
-From this folder:
 
 ```bash
 python3 -m http.server 5173
